@@ -1,0 +1,12 @@
+Afterglow Looks for Claude Code
+
+This mod includes scene code from the theme-examples plugin by Anthropic,
+licensed under the Apache License, Version 2.0 (see LICENSE):
+https://github.com/anthropics/claude-plugins-official/tree/main/plugins/theme-examples
+
+Taken unchanged: hooks/scenes/honu-lagoon.ts, paper-garden.ts, halftone-dawn.ts,
+snow-pines.ts, vector-range.ts, night-reef.ts and dither-dunes.ts.
+Changed: hooks/scenes/fireworks.ts is adapted from hooks/fireworks.ts; its bursts
+loop every 12 seconds over a scene instead of playing once.
+
+The synthwave sunset, Afterglow, the palettes and the /look picker are new work.

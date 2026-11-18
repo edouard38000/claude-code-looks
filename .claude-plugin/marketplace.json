@@ -1,0 +1,6 @@
+{
+  "name": "afterglow-looks",
+  "description": "Animated backgrounds and matching themes for Claude Code on desktop",
+  "owner": { "name": "Edouard the Ginger" },
+  "plugins": [{ "name": "afterglow-looks", "source": "./" }]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "afterglow-looks",
+  "version": "0.4.0",
+  "description": "Afterglow plus the ten animated backgrounds from the Claude Code themes video, with matching colors, picked with /look",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Edouard the Ginger"
+  }
+}
