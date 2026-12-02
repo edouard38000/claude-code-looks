@@ -1,0 +1,9 @@
+# Paths an agent should not hand-edit. Read by the owner's path-guard hook (deny = refuse, ask = ask first).
+deny hooks/make-colors.js  # generated from the design system's theme code; sha256 checksums in its header
+deny hooks/scenes/honu-lagoon.*  # taken unchanged per NOTICE; change via a wrapper (like fireworks.ts) or update NOTICE
+deny hooks/scenes/paper-garden.*  # taken unchanged per NOTICE; change via a wrapper (like fireworks.ts) or update NOTICE
+deny hooks/scenes/halftone-dawn.*  # taken unchanged per NOTICE; change via a wrapper (like fireworks.ts) or update NOTICE
+deny hooks/scenes/snow-pines.*  # taken unchanged per NOTICE; change via a wrapper (like fireworks.ts) or update NOTICE
+deny hooks/scenes/vector-range.*  # taken unchanged per NOTICE; change via a wrapper (like fireworks.ts) or update NOTICE
+deny hooks/scenes/night-reef.*  # taken unchanged per NOTICE; change via a wrapper (like fireworks.ts) or update NOTICE
+deny hooks/scenes/dither-dunes.*  # taken unchanged per NOTICE; change via a wrapper (like fireworks.ts) or update NOTICE
